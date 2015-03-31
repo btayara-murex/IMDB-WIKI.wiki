@@ -1,0 +1,2 @@
+[Large scale incremental map-reduce systems, for the web](http://www.mpi-sws.org/~rodrigo/chgpropagation-hotcloud11.pdf)
+Large-scale Incremental Data Processing with Change Propagation : This presents a prototype of map reduce modification that uses a dependency graph to only recomputed the needed parts. It also provides interesting links and discussions about the tradeoffs of the different approaches to large scale computations
